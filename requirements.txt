@@ -1,0 +1,5 @@
+pydantic-ai>=0.0.14
+python-telegram-bot>=21.0
+python-dotenv>=1.0.0
+matplotlib>=3.8.0
+pillow>=10.0.0
